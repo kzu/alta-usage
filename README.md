@@ -1,6 +1,8 @@
 # Provider Usage for CodeAlta
 
-See subscription limits and reset times without leaving the prompt. Click the horizontal chart icon above the prompt to open the two-column quick view.
+See subscription limits and reset times without leaving the prompt. Click the blue horizontal chart icon just to the left of Browser and MCP to open the two-column quick view.
+
+![The blue Provider usage chart button beside Browser and MCP in the prompt panel](docs/provider-usage-button.png)
 
 The **Favorites** switch starts enabled when you have favorite providers. Turn it off to see all enabled providers that report usage. The header refresh button updates the visible providers. Click outside the popover or press Escape to dismiss it.
 
