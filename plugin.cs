@@ -3,9 +3,9 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using CodeAlta.Plugins.Abstractions;
 
-[Plugin("favorite-provider-usage", DisplayName = "Favorite provider usage",
+[Plugin("provider-usage", DisplayName = "Provider usage",
     Description = "Shows provider subscription limits above the prompt.", Frontends = PluginFrontends.Desktop)]
-public sealed class FavoriteProviderUsagePlugin : PluginBase
+public sealed class ProviderUsagePlugin : PluginBase
 {
     private readonly ConcurrentDictionary<UsageFilter, string> _readings = new();
 

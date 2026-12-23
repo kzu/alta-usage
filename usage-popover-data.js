@@ -1,4 +1,4 @@
-export const readingEvent = "favorite-provider-usage:reading";
+export const readingEvent = "provider-usage:reading";
 
 // A prompt-region script receives data through the command and the host's refreshed content.
 export function mount(root) {
